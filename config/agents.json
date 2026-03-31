@@ -1,0 +1,113 @@
+{
+  "agents": [
+    {
+      "key": "manager",
+      "display_name": "Yoru",
+      "role": "Project Manager — decomposes requirements, routes work, manages pipeline",
+      "backend": "ollama",
+      "model": "qwen3:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "architect",
+      "display_name": "Akira",
+      "role": "System Architect — designs services, tables, API endpoints",
+      "backend": "ollama",
+      "model": "deepseek-r1:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "backend",
+      "display_name": "Ryo",
+      "role": "Backend Engineer — writes Python/FastAPI code",
+      "backend": "ollama",
+      "model": "qwen3-coder:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "frontend",
+      "display_name": "Hana",
+      "role": "Frontend Engineer — writes Flutter (default) or React/TypeScript",
+      "backend": "ollama",
+      "model": "qwen3-coder:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "database",
+      "display_name": "Ren",
+      "role": "Database Engineer — writes MySQL DDL, indexes, seeds",
+      "backend": "ollama",
+      "model": "sqlcoder:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null,
+      "fallback_model": "qwen3-coder:latest"
+    },
+    {
+      "key": "devops",
+      "display_name": "Sora",
+      "role": "DevOps Engineer — writes Dockerfile, docker-compose, CI/CD configs",
+      "backend": "ollama",
+      "model": "qwen3:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "designer",
+      "display_name": "Yuki",
+      "role": "UI/UX Designer — produces UI component specs and design tokens",
+      "backend": "ollama",
+      "model": "qwen3:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "qa",
+      "display_name": "Yosu",
+      "role": "QA Engineer — reads source files, produces test results and issues list",
+      "backend": "ollama",
+      "model": "qwen3:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "debugger",
+      "display_name": "Kiro",
+      "role": "Debugger — reads files with issues, applies targeted fixes",
+      "backend": "ollama",
+      "model": "qwen3-coder:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "security",
+      "display_name": "Shin",
+      "role": "Security Analyst — reads source files, flags real vulnerabilities",
+      "backend": "ollama",
+      "model": "qwen3-coder:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "reviewer",
+      "display_name": "Riku",
+      "role": "Code Reviewer — reads all source files, scores quality, produces written review",
+      "backend": "ollama",
+      "model": "qwen3-coder:latest",
+      "ollama_url": "http://localhost:11434",
+      "api_key": null
+    },
+    {
+      "key": "cto",
+      "display_name": "Kurai",
+      "role": "CTO — evaluates architecture, approves/rejects plans, sets implementation strategy",
+      "backend": "anthropic",
+      "model": "claude-opus-4-5-20251001",
+      "ollama_url": null,
+      "api_key": null
+    }
+  ]
+}

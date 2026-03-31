@@ -1,0 +1,12 @@
+services:
+  orchester-sandbox:
+    build:
+      context: ./docker/sandbox
+      dockerfile: Dockerfile
+    profiles: ["sandbox"]
+    network_mode: none
+    volumes:
+      - type: bind
+        source: ${WORKSPACE_PATH:-D:\work}
+        target: /workspace
+        read_only: false
